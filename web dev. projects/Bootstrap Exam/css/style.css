@@ -1,0 +1,110 @@
+html {
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  background-color: #F7F7F7;
+}
+:root{
+    --title_color_2:  #1C1C1C  ;
+    --title_color:  #343434  ;
+}
+
+.title_color{
+    color: #343434 ;
+}
+
+.title_color_2{
+    color:  #1C1C1C ;
+}
+
+li {
+  list-style: none;
+}
+
+
+@font-face{
+    font-family:'Montserrat-500'  ;
+    src: url(../fonts/Montserrat/static/Montserrat-Medium.ttf);
+
+}
+@font-face{
+    font-family:'Montserrat-600'  ;
+    src: url(../fonts/Montserrat/static/Montserrat-SemiBold.ttf);
+
+}
+@font-face{
+    font-family:'Montserrat-700'  ;
+    src: url(../fonts/Montserrat/static/Montserrat-Bold.ttf);
+
+}
+@font-face{
+    font-family:'Montserrat-800'  ;
+    src: url(../fonts/Montserrat/static/Montserrat-ExtraBold.ttf);
+
+}
+@font-face{
+    font-family:'Montserrat-900'  ;
+    src: url(../fonts/Montserrat/static/Montserrat-Black.ttf);
+
+}
+
+.w-60 {
+  width: 60%;
+}
+.w-65 {
+  width: 65%;
+}
+.w-70 {
+  width: 70%;
+}
+.w-40 {
+  width: 40%;
+}
+.w-10 {
+  width: 10%;
+}
+.w-12 {
+  width: 12%;
+}
+.w-85 {
+    width: 85%;
+}
+.w-80 {
+    width: 80%;
+}
+
+.h-70 {
+  height: 70%;
+}
+
+.py-6 {
+  padding: 8rem 0;
+}
+
+.py-7{
+padding: .625rem 0 ;
+
+}
+
+.nav-link{
+    color: #111 ;
+}
+
+.nav-gap {
+    gap: 2rem;
+  }
+
+  .navbar-nav{
+    padding-right: 3.2rem !important;
+    
+}
+
+.navbar-icon{
+      padding-left:6rem !important;
+
+  }
+
+.nav_icon_font{
+    font-size: 1.125rem;
+    font-family: Montserrat-800 ;
+}

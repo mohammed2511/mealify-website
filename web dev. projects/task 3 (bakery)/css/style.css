@@ -1,0 +1,283 @@
+body {
+  margin: 0px 0px;
+}
+
+.header {
+  background-image: url(../images/drew-coffman-1872.jpg);
+  background-size: cover;
+  height: 100vh;
+}
+
+.content {
+  text-align: center;
+  padding-top: 270px;
+  font-size: x-large;
+
+  color: white;
+  width: 48%;
+  margin: auto;
+}
+h1 {
+  margin: 20px 0px;
+  font-size: 80px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 15px 25px;
+  color: white;
+  font-size: 15px;
+  border-radius: 5px;
+}
+.button_1 {
+  background-color: #8e7754;
+  border-color: #8e7754;
+  border-style: solid;
+  margin-right: 5px;
+}
+.button_2 {
+  background-color: transparent;
+  border-color: white;
+  border-style: solid;
+}
+
+.second_page {
+  background-color: #ffffff;
+}
+
+.sec_pg_photo {
+  display: inline-block;
+  width: 35%;
+  vertical-align: top;
+  margin: 119px 50px 119px 150px;
+}
+
+.sec_pg_photo img {
+  width: 100%;
+}
+
+.sec_pg_content {
+  width: 40%;
+  display: inline-block;
+  margin-top: 180px;
+  margin-left: 50px;
+}
+
+.sec_pg_title {
+  font-size: 32;
+}
+
+
+
+
+.sec_pg_content img {
+  width: 40px;
+  border-radius: 20px;
+  border: 1px solid #e1e1e1;
+}
+
+td {
+  padding-right: 15px;
+}
+
+.icon_describtion {
+  color: #686868;
+  font-size: 17;
+}
+
+.third_page {
+  background-color: #f8f8f8;
+}
+
+.thrd_pg_content {
+  width: 40%;
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 180px;
+  margin-left: 150px;
+}
+
+.thrd_pg_title {
+  font-size: 32;
+}
+
+.thrd_pg_paragraph {
+  color: #686868;
+  font-size: 17;
+}
+
+.thrd_pg_photo {
+  width: 35%;
+  display: inline-block;
+  margin: 110px 50px 110px 75px;
+}
+.thrd_pg_photo img {
+  width: 100%;
+}
+
+.fourth_page {
+  background-color: #ffffff;
+  text-align: center;
+  margin: auto;
+  width: 85%;
+}
+
+.frth_pg_heading {
+  padding-top: 100px;
+}
+
+.frth_pg_title {
+  font-size: 32;
+}
+
+.frth_pg_paragraph {
+  color: #686868;
+  font-size: 17;
+}
+
+.frth_pg_content {
+  float: left;
+  width: 30%;
+  padding: 60px 17px;
+}
+
+.frth_pg_content img {
+  width: 100%;
+}
+
+.frth_pg_content_title {
+  font-size: 24;
+}
+
+.fifth_page {
+  background-color: #f8f8f8;
+}
+
+.ffth_pg_content {
+  width: 40%;
+  float: left;
+  margin-top: 100px;
+  margin-left: 150px;
+}
+
+.ffth_pg_title {
+  font-size: 32;
+}
+
+.ffth_pg_paragraph {
+  color: #686868;
+  font-size: 17;
+}
+
+.ffth_pg_content img {
+  background-color: #8e7754;
+  width: 40px;
+  border-radius: 20px;
+  border: 1px solid #e1e1e1;
+}
+.ffth_pg_map {
+  width: 35%;
+  float: left;
+  margin: 110px 30px 110px 75px;
+}
+.ffth_pg_map img {
+  width: 100%;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.last_pg_background {
+  background-color: #403d38;
+  background-image: url(../images/contact-details-map.png);
+  background-repeat: no-repeat;
+  background-position: 1080px 170px;
+  background-blend-mode: overlay;
+}
+
+.last_page {
+  width: 80%;
+  margin: auto;
+}
+
+.last_pg_content {
+  float: left;
+  width: 22%;
+  padding: 50px 18px 60px;
+}
+
+h3 {
+  color: white;
+  padding-bottom: 7px;
+}
+
+.last_pg_paragraph {
+  color: #969696;
+  font-size: 16;
+  
+}
+
+.last_pg_content img {
+  width: 40px;
+  border-radius: 20px;
+}
+
+.pad{
+line-height: 28px;
+padding-bottom: 7px;
+
+}
+.border {
+  border-style: solid;
+  border-color: #4a4742;
+  border-width: 0px 0px 1px 0px;
+  padding-bottom: 12px;
+  padding-top: 12px;
+}
+
+.last_icon{
+
+  float: left;
+  width: 30%px;
+
+}
+.last_icon_content{
+  float: left;
+  width: 70%;
+  color: #969696;
+  font-size: 16;
+  padding-bottom: 12px;
+  padding-top: 12px;
+  
+}
+
+.final {
+  background-color: #353330;
+}
+
+.logo {
+  width: 25%;
+  margin: auto;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.logo .img {
+  padding-bottom: 8%;
+  width: 100%;
+}
+
+.logo table img {
+  width: 40px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+
+  background-color: #484540;
+}
+.social_icons {
+  width: 60%;
+  margin: auto;
+  padding-top: 25px;
+  padding-bottom: 12%;
+}

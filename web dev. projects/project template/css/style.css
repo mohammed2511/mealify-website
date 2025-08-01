@@ -1,0 +1,45 @@
+html {
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+:root{
+    --main_color:    ;
+}
+
+li {
+  list-style: none;
+}
+
+.w-60 {
+  width: 60%;
+}
+.w-65 {
+  width: 65%;
+}
+.w-70 {
+  width: 70%;
+}
+.w-40 {
+  width: 40%;
+}
+.w-10 {
+  width: 10%;
+}
+.w-12 {
+  width: 12%;
+}
+.w-85 {
+    width: 85%;
+}
+.w-80 {
+    width: 80%;
+}
+
+.h-70 {
+  height: 70%;
+}
+
+.py-6 {
+  padding: 8rem 0;
+}

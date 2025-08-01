@@ -1,0 +1,428 @@
+html {
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  background-color: #f5f5f5;
+}
+
+li {
+  list-style: none;
+}
+
+.w-60 {
+  width: 60%;
+}
+.w-65 {
+  width: 65%;
+}
+.w-70 {
+  width: 70%;
+}
+.w-40 {
+  width: 40%;
+}
+.w-10 {
+  width: 10%;
+}
+
+.h-70 {
+  height: 70%;
+}
+
+.w-12 {
+  width: 12%;
+}
+.w-85 {
+  width: 85%;
+}
+.w-80 {
+  width: 80%;
+}
+.py-6 {
+  padding: 8rem 0;
+}
+
+.brdr {
+  border: solid 0.625rem #0078ff;
+}
+
+.div_hover {
+  transition: 0.4s;
+}
+
+.div1_hover:hover .div_hover {
+  background-color: #0078ff;
+  border: solid 0.625rem #cde1f8;
+}
+
+.fw-500 {
+  font-weight: 500;
+}
+.fw-600 {
+  font-weight: 600;
+}
+.fw-700 {
+  font-weight: 700;
+}
+
+.mt-6 {
+  margin-top: 3.75rem;
+}
+.mb-6 {
+  margin-bottom: 3.75rem;
+}
+
+.navbar-nav li {
+  position: relative;
+  overflow: hidden;
+  height: 2.5rem;
+}
+
+.navbar-nav li::after {
+  content: "";
+  position: absolute;
+  bottom: 0.4375rem;
+  left: 0%;
+  width: 70%;
+  height: 0.125rem;
+  background-color: white;
+  transform: translateX(-101%);
+  transition: 0.3s;
+}
+
+.navbar-nav li:hover::after {
+  transform: translateX(0%);
+}
+
+.nav-item {
+  width: fit-content;
+}
+
+.nav-gap {
+  gap: 1rem;
+}
+
+.nav-link {
+  color: #fff !important;
+  padding-right: 1rem !important;
+  padding-left: 0 !important;
+}
+
+.pg_1_img {
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5) 0% 100%),
+    url(../images/hero-bg.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  width: 100%;
+}
+
+.page_1 h1 {
+  font-size: 4.5rem;
+}
+.page_2 h2 {
+  position: relative;
+  width: fit-content;
+  margin-bottom: 1.875rem;
+}
+
+.page_2 h2::after {
+  content: "";
+  position: absolute;
+  background-color: #0078ff;
+  bottom: -0.3125rem;
+  left: 0;
+  width: 70%;
+  height: 0.1875rem;
+}
+
+.icon_pg_3 {
+  width: 7.5rem;
+  height: 7.5rem;
+}
+.icon_pg_3 img {
+  top: 30%;
+}
+
+.bar {
+  height: 0.625rem;
+  width: 100%;
+  background-color: #cde1f8;
+  margin: 0.625rem 0;
+}
+
+.pg_2_span span {
+  font-weight: 400;
+  font-size: 1rem;
+  color: #4e4e4e;
+}
+
+.p_style {
+  font-weight: 400;
+  font-size: 1rem;
+  color: #4e4e4e;
+}
+
+.small_title {
+  font-weight: 400;
+  font-size: 1rem;
+  color: #4e4e4e;
+  position: relative;
+}
+
+.small_title::after {
+  content: "";
+  position: absolute;
+  background-color: #0078ff;
+  bottom: -1.25rem;
+  left: 49%;
+  width: 3%;
+  height: 0.25rem;
+}
+
+.bar_1 {
+  height: 0.625rem;
+  width: 85%;
+  background-color: #0078ff;
+}
+.bar_2 {
+  height: 0.625rem;
+  width: 75%;
+  background-color: #0078ff;
+}
+.bar_3 {
+  height: 0.625rem;
+  width: 50%;
+  background-color: #0078ff;
+}
+.bar_4 {
+  height: 0.625rem;
+  width: 90%;
+  background-color: #0078ff;
+}
+
+.page_3 h3 {
+  font-size: 1.375rem;
+  font-weight: 500;
+  color: #1e1e1e;
+}
+
+.pg_4_img {
+  background-image: linear-gradient(rgb(0, 120, 255, 0.7) 0% 100%),
+    url(../images/counters-bg.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.page_4 h3 {
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.pg_4_brdr {
+  border: solid 0.625rem rgba(255, 255, 255, 0.7);
+}
+
+.icon_pg_4 {
+  width: 5rem;
+  height: 5rem;
+}
+.icon_pg_4 img {
+  top: 20%;
+}
+
+.pg_5_hover .col-2 img {
+  width: 3.125rem;
+  height: 3.125rem;
+}
+
+.h2_style {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1e1e1e;
+}
+
+.h3_style {
+  font-size: 1.1875rem;
+  font-weight: 500;
+  color: #1e1e1e;
+}
+
+.pg_5_img img {
+  transition: 1s;
+}
+
+.page_5 .pg_5_hover:hover .pg_5_img img {
+  scale: 1.4;
+}
+
+.page_5 span {
+  font-weight: 400;
+  font-size: 0.8125rem;
+  color: #0078ff;
+}
+.page_5 .pg_5_hover p {
+  font-weight: 400;
+  font-size: 0.8125rem;
+  color: #4e4e4e;
+}
+
+.pg_6_img {
+  background-image: linear-gradient(rgb(0, 120, 255, 0.7) 0% 100%),
+    url(../images/overlay-bg.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.page_6 h2 {
+  font-weight: 600;
+  font-size: 1.375rem;
+  color: white;
+  padding: 0.9375rem 0;
+  margin: 0;
+}
+.page_6 p {
+  font-weight: 300;
+  font-size: 1.25rem;
+  color: white;
+  padding-bottom: 2.5rem;
+}
+
+.pg_6_profile {
+  width: 9rem;
+  height: 9rem;
+}
+
+.pg_7_color {
+  background-color: #f8f8f8;
+}
+
+.pg_7_p_hover {
+  transition: 0.4s;
+}
+
+.pg_7_p_hover:hover {
+  color: #0078ff;
+}
+
+.brdr_div_pg_7 {
+  border: 0.0625rem solid #d2d2d2;
+}
+
+.pg_7_icn_wdth {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.div_blue_box1 {
+  position: relative;
+}
+
+.div_blue_box1::after {
+  content: "TRAVEL";
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-align: center;
+  color: white;
+  top: 95%;
+  left: 50%;
+  transform: translatex(-50%);
+  position: absolute;
+  background-color: #0078ff;
+  padding-top: 0.3125rem;
+  width: 70px;
+  height: 30px;
+  border: 2px solid #0078ff;
+  border-radius: 0.3125rem;
+}
+
+.div_blue_box2 {
+  position: relative;
+}
+
+.div_blue_box2::after {
+  content: "WEB DESIGN";
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-align: center;
+  color: white;
+  top: 95%;
+  left: 50%;
+  transform: translatex(-50%);
+  position: absolute;
+  background-color: #0078ff;
+  padding-top: 0.3125rem;
+  width: 90px;
+  height: 30px;
+  border: 2px solid #0078ff;
+  border-radius: 0.3125rem;
+}
+
+.page_8 h2 {
+  font-weight: 500;
+  font-size: 2rem;
+  position: relative;
+  width: fit-content;
+}
+
+.page_8 span {
+  font-weight: 400;
+  color: #4e4e4e;
+}
+
+.pg_8_h2::after {
+  content: "";
+  position: absolute;
+  background-color: #0078ff;
+  bottom: -10px;
+  left: 0;
+  width: 40%;
+  height: 3px;
+}
+
+textarea {
+  height: 7.5rem;
+}
+
+.pg_8_icn_wdth {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+.pg_8_brdr_color {
+  border: solid 0.2188rem #0078ff;
+}
+
+.pg_8_icon_hover img {
+  transition: 0.5s;
+}
+
+.pg_8_icon_hover img:hover {
+  border: solid 0.2188rem #cde1f8;
+  background-color: #0078ff;
+}
+
+.pg_8_btn {
+  background-color: #0078ff !important;
+  font-weight: 400;
+  font-size: 1.1875rem;
+  transition: 0.2s !important;
+  border: solid 0.25rem white !important;
+}
+
+.pg_8_btn:hover {
+  background-color: #3393ff !important;
+  border: solid 0.25rem #cde1f8 !important;
+}
+
+.pg_8_btn {
+  margin-left: 50%;
+}
+
+.page_last {
+  font-weight: 400;
+  background-color: #0062d3 !important;
+}
+
+.page_last span {
+  font-weight: 700;
+}
